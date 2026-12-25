@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="آية من القرآن الكريم وحديث صحيح، يتجددان كل يوم.">
-<meta property="og:title" content="آية اليوم"><meta property="og:description" content="آية من القرآن الكريم وحديث صحيح، يتجددان كل يوم."><meta property="og:type" content="website">
-<meta name="theme-color" content="#f5f1e7"><title>آية اليوم</title>
+<meta property="og:title" content="زاد اليوم"><meta property="og:description" content="آية من القرآن الكريم وحديث صحيح، يتجددان كل يوم."><meta property="og:type" content="website">
+<meta name="theme-color" content="#f5f1e7"><title>زاد اليوم</title>
 <style>
 @font-face{font-family:AmiriWeb;src:url('arabic.woff') format('woff');font-display:swap}
 :root{color-scheme:light;--ground:#f5f1e7;--paper:#fffdf7;--ink:#203b31;--muted:#4c6356;--green:#174d3e;--gold:#775a2d;--line:#e7ddc4;--body:system-ui,Tahoma,sans-serif;--serif:AmiriWeb,'Noto Naskh Arabic','Geeza Pro',serif}
@@ -44,7 +44,7 @@ button svg{width:17px;height:17px}
 <article class="card" aria-labelledby="title">
 <header>
 <svg class="emblem" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M30 3c5 8 15 9 15 18 8-1 13 4 13 9s-5 10-13 9c0 9-10 10-15 18-5-8-15-9-15-18C7 40 2 35 2 30s5-10 13-9c0-9 10-10 15-18Z" stroke="currentColor"/><circle cx="30" cy="30" r="16" stroke="currentColor" opacity=".35"/><path d="M20 33c4-3 7-3 10 0 3-3 6-3 10 0v-8c-4-3-7-3-10 0-3-3-6-3-10 0v8Zm10-8v8" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg>
-<h1 id="title">آية اليوم</h1><p class="date"><time id="date"></time></p>
+<h1 id="title">زاد اليوم</h1><p class="date"><time id="date"></time></p>
 </header>
 <section class="verse-section" aria-labelledby="verse-title">
 <h2 id="verse-title">من القرآن الكريم</h2><blockquote class="verse" id="verse"></blockquote>
@@ -199,7 +199,7 @@ function render(now = new Date()){
   get('hadith-ref').textContent=href;
   get('hadith-ref').href=hadithLink;
   const link=new URL(base); link.searchParams.set('date',key);
-  payload=['آية اليوم',dateLabel.format(day),'',verseText,qref,'','«'+hadithText+'»',href,'','تصميم وإعداد: أحمد محمد طه','النص القرآني: مشروع تنزيل (tanzil.net)',link.href].join('\n');
+  payload=['زاد اليوم',dateLabel.format(day),'',verseText,qref,'','«'+hadithText+'»',href,'','تصميم وإعداد: أحمد محمد طه','النص القرآني: مشروع تنزيل (tanzil.net)',link.href].join('\n');
   get('back').hidden=pinned===null;
   get('actions').hidden=false;
   get('cadence').hidden=false;
@@ -219,7 +219,7 @@ async function copy(){
   }
 }
 get('copy').addEventListener('click',copy);
-get('share').addEventListener('click',async()=>{try{await navigator.share({title:'آية اليوم',text:payload});}catch(e){if(e.name!=='AbortError') await copy();}});
+get('share').addEventListener('click',async()=>{try{await navigator.share({title:'زاد اليوم',text:payload});}catch(e){if(e.name!=='AbortError') await copy();}});
 render();
 if(pinned===null){setInterval(()=>render(),15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render();});}
 </script>
